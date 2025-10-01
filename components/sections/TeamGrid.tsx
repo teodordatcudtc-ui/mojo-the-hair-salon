@@ -9,7 +9,7 @@ const teamMembers = [
     role: 'Owner - MOJO The Hair Salon',
     experience: '10+ ani experiență',
     specialties: ['Management', 'Color Expert', 'Creative Director', 'Business Development'],
-    description: 'Fondatoarea salonului MOJO, COCO aduce pasiunea și experiența pentru a crea un spațiu unic de frumusețe.',
+    description: 'Fondatoarul salonului MOJO, COCO aduce pasiunea și experiența pentru a crea un spațiu unic de frumusețe.',
     image: '/images/team/coco.jpg',
     social: {
       instagram: 'https://www.instagram.com/mojothehairsalon/',
